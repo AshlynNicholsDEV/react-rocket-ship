@@ -4,7 +4,10 @@ import { books } from '../data';
 
 const Featured = () => {
   return (
-    <section className="featured">
+    <section
+      id="features"
+      className="featured"
+    >
       <div className="container">
         <div className="row">
           <h2 className="section__title">

@@ -73,6 +73,7 @@ const Nav = ({ cartCount }) => {
               <Link
                 to="/"
                 className="menu__link"
+                onClick={closeMenu}
               >
                 Home
               </Link>
@@ -81,6 +82,7 @@ const Nav = ({ cartCount }) => {
               <Link
                 to="/books"
                 className="menu__link"
+                onClick={closeMenu}
               >
                 Books
               </Link>
@@ -89,6 +91,7 @@ const Nav = ({ cartCount }) => {
               <Link
                 to="/cart"
                 className="menu__link"
+                onClick={closeMenu}
               >
                 Cart
               </Link>
