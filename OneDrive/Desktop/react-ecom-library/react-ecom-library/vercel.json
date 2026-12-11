@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "create-react-app",
+  "outputDirectory": "build",
+  "rewrites": [
+    { "source": "/books", "destination": "/index.html" },
+    { "source": "/books/:id", "destination": "/index.html" },
+    { "source": "/cart", "destination": "/index.html" }
+  ]
+}
